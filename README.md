@@ -47,6 +47,7 @@ Quantity (Liters)	Discount
 Key challenge: optimize ordering strategy to maximize discounts without running out of fuel
 
 Methodology
+
 Data Processing
 Merged all datasets (locations, tanks, invoices, fuel levels)
 Handled missing values and inconsistencies
@@ -55,7 +56,9 @@ Exploratory Data Analysis (EDA)
 Visualized fuel levels over time for each tank
 Identified patterns in consumption and replenishment
 Detected stations at risk of stockouts
+
 Analysis Performed
+
 1. Current Inventory Evaluation
 Analyzed ordering frequency and quantities
 Measured discount usage and cost efficiency
@@ -69,19 +72,25 @@ Identified cheapest purchasing days
 4. Capacity Expansion Analysis
 Evaluated benefits of adding new tanks
 Estimated long-term cost savings (5-year projection)
+
 Key Insights
+
 Many stations fail to maximize discount thresholds, leading to higher costs
 Inventory patterns show inefficient ordering cycles
 Some locations are at risk of stockouts due to poor timing
 Strategic bulk ordering can significantly reduce costs
 Certain days of the week offer lower fuel prices
+
 Recommendations
+
 Increase order sizes to hit higher discount tiers
 Use 7-day consumption thresholds for smarter replenishment timing
 Standardize ordering schedules across locations
 Purchase fuel on historically cheaper days
 Consider adding tanks at high-demand locations
+
 Tools & Technologies
+
 Python
 Jupyter Notebook
 Pandas
