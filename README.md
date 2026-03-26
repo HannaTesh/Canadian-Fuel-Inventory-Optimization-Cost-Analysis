@@ -1,10 +1,11 @@
-Overview
+# Canadian Fuel Inventory Optimization & Cost Analysis
+## Overview
 
 This project analyzes real-world gas station fuel data to evaluate inventory management practices and recommend cost-effective ordering strategies. The goal is to minimize fuel purchasing costs while maintaining sufficient inventory levels to avoid stockouts.
 
 The analysis uses Python to clean, merge, and explore multiple datasets, followed by data-driven recommendations for optimizing fuel replenishment.
 
-Dataset Description
+## Dataset Description
 
 The project uses multiple datasets representing gas station operations:
 
@@ -25,7 +26,8 @@ Timestamped inventory data
 
 These datasets track over a year of fuel purchases and inventory levels across multiple gas stations.
 
-Objectives
+## Objectives
+
 Evaluate current fuel inventory management
 Identify inefficiencies in ordering patterns
 Maximize supplier discount savings
@@ -46,7 +48,7 @@ Quantity (Liters)	Discount
 
 Key challenge: optimize ordering strategy to maximize discounts without running out of fuel
 
-Methodology
+## Methodology
 
 Data Processing
 Merged all datasets (locations, tanks, invoices, fuel levels)
@@ -57,7 +59,7 @@ Visualized fuel levels over time for each tank
 Identified patterns in consumption and replenishment
 Detected stations at risk of stockouts
 
-Analysis Performed
+## Analysis Performed
 
 1. Current Inventory Evaluation
 Analyzed ordering frequency and quantities
@@ -73,7 +75,7 @@ Identified cheapest purchasing days
 Evaluated benefits of adding new tanks
 Estimated long-term cost savings (5-year projection)
 
-Key Insights
+## Key Insights
 
 Many stations fail to maximize discount thresholds, leading to higher costs
 Inventory patterns show inefficient ordering cycles
@@ -81,7 +83,7 @@ Some locations are at risk of stockouts due to poor timing
 Strategic bulk ordering can significantly reduce costs
 Certain days of the week offer lower fuel prices
 
-Recommendations
+## Recommendations
 
 Increase order sizes to hit higher discount tiers
 Use 7-day consumption thresholds for smarter replenishment timing
@@ -89,7 +91,7 @@ Standardize ordering schedules across locations
 Purchase fuel on historically cheaper days
 Consider adding tanks at high-demand locations
 
-Tools & Technologies
+## Tools & Technologies
 
 Python
 Jupyter Notebook
